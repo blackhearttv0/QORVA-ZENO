@@ -22,7 +22,7 @@ class MainActivity : ComponentActivity() {
             QorvaZenoTheme {
                 Surface(modifier = Modifier.fillMaxSize(), color = NavyBackground) {
                     val navController = rememberNavController()
-                    AppNavHost(navController = navController)
+                    AppNavHost()
                 }
             }
         }
